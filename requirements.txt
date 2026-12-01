@@ -15,3 +15,4 @@ requests
 psycopg2-binary
 cloudinary
 razorpay
+psycopg[binary]
